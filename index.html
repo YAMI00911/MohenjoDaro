@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohenjo Daro: The Dual Age Civilization</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="presentation-container">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <h3>Mohenjo Daro</h3>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#" data-slide="0" class="nav-link active">Title</a></li>
+                <li><a href="#" data-slide="1" class="nav-link">Overview</a></li>
+                <li><a href="#" data-slide="2" class="nav-link important">Board Design & Maps</a></li>
+                <li><a href="#" data-slide="3" class="nav-link important">Card Designs</a></li>
+                <li><a href="#" data-slide="4" class="nav-link important">Turn Structure</a></li>
+                <li><a href="#" data-slide="5" class="nav-link">Special Abilities</a></li>
+                <li><a href="#" data-slide="6" class="nav-link">Victory Conditions</a></li>
+                <li><a href="#" data-slide="7" class="nav-link">Setup & Components</a></li>
+                <li><a href="#" data-slide="8" class="nav-link">Resources</a></li>
+            </ul>
+            <div class="progress-indicator">
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <div class="progress-text">1 / 9</div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Navigation Controls -->
+            <div class="nav-controls">
+                <button class="nav-btn prev-btn" id="prevBtn">‹ Previous</button>
+                <button class="nav-btn next-btn" id="nextBtn">Next ›</button>
+            </div>
+
+            <!-- Slides Container -->
+            <div class="slides-container">
+                
+                <!-- Slide 1: Title -->
+                <div class="slide active" data-slide="0">
+                    <div class="slide-content title-slide">
+                        <div class="indus-ornament">🏺</div>
+                        <h1 class="rusty-gold-title">Mohenjo Daro</h1>
+                        <h2>The Dual Age Civilization Board Game</h2>
+                        <p class="subtitle">Experience 4,500 years of history through reversible gameplay</p>
+                        <div class="indus-ornament">⚱️</div>
+                    </div>
+                </div>
+
+                <!-- Slide 2: Game Overview -->
+                <div class="slide" data-slide="1">
+                    <div class="slide-content">
+                        <h2>Game Overview</h2>
+                        <div class="overview-grid">
+                            <div class="overview-card">
+                                <h3>🏛️ Game Details</h3>
+                                <p><strong>Type:</strong> Civilization-building strategy game</p>
+                                <p><strong>Players:</strong> 2-4 players</p>
+                                <p><strong>Duration:</strong> 90-120 minutes</p>
+                                <p><strong>Age:</strong> 12+</p>
+                            </div>
+                            <div class="overview-card">
+                                <h3>🔄 Dual Era Board</h3>
+                                <p>Reversible board representing Ancient Era (2600-1900 BCE) and Modern Era (archaeological rediscovery)</p>
+                            </div>
+                            <div class="overview-card">
+                                <h3>🏗️ Urban Planning</h3>
+                                <p>Advanced urban planning mechanics inspired by Mohenjo Daro's sophisticated grid system and water management</p>
+                            </div>
+                            <div class="overview-card">
+                                <h3>🌊 Water Management</h3>
+                                <p>Build drainage systems, wells, and the Great Bath. Manage monsoons and river flow for civilization survival</p>
+                            </div>
+                            <div class="overview-card">
+                                <h3>🗂️ Portal Cards</h3>
+                                <p>Special ability cards with portals, disasters, and technological advances that shape your civilization's destiny</p>
+                            </div>
+                            <div class="overview-card">
+                                <h3>🏆 Multiple Victory Paths</h3>
+                                <p>Urban Planning, Trade Dominance, Archaeological Discovery, Technological Advancement, or Time Master</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3: Board Design & Maps -->
+                <div class="slide" data-slide="2">
+                    <div class="slide-content">
+                        <h2>Board Design & Maps</h2>
+                        <div class="dual-board-container">
+                            <div class="board-side ancient">
+                                <h3>🏺 SIDE A: Ancient Era Board (2600-1900 BCE)</h3>
+                                <div class="board-map">
+                                    <div class="map-grid ancient-map">
+                                        <div class="river-system">
+                                            <div class="indus-river"></div>
+                                        </div>
+                                        <div class="city harappa" data-city="Harappa">
+                                            <span class="city-name">Harappa</span>
+                                            <span class="city-features">Trade Hub, Granaries</span>
+                                        </div>
+                                        <div class="city mohenjodaro" data-city="Mohenjo Daro">
+                                            <span class="city-name">Mohenjo Daro</span>
+                                            <span class="city-features">Great Bath, Grid Layout</span>
+                                        </div>
+                                        <div class="city lothal" data-city="Lothal">
+                                            <span class="city-name">Lothal</span>
+                                            <span class="city-features">Dockyard, Bead Making</span>
+                                        </div>
+                                        <div class="city dholavira" data-city="Dholavira">
+                                            <span class="city-name">Dholavira</span>
+                                            <span class="city-features">Water Reservoirs</span>
+                                        </div>
+                                        <div class="trade-route mesopotamia">→ Mesopotamia</div>
+                                        <div class="trade-route egypt">↙ Egypt</div>
+                                        <div class="trade-route central-asia">↑ Central Asia</div>
+                                    </div>
+                                </div>
+                                <div class="board-features">
+                                    <h4>Key Features:</h4>
+                                    <ul>
+                                        <li>Indus River system flowing north to south</li>
+                                        <li>Major cities: Harappa (north), Mohenjo Daro (center), Lothal (south), Dholavira (west)</li>
+                                        <li>Trade routes to Mesopotamia, Egypt, Central Asia</li>
+                                        <li>Agricultural zones along river, metal deposits in hills</li>
+                                        <li>Special locations: Great Bath, Granaries, Dockyard</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <div class="board-side modern">
+                                <h3>⚱️ SIDE B: Modern Era Board (Archaeological Discovery)</h3>
+                                <div class="board-map">
+                                    <div class="map-grid modern-map">
+                                        <div class="modern-city karachi" data-city="Karachi">
+                                            <span class="city-name">Karachi</span>
+                                            <span class="city-features">Major Port</span>
+                                        </div>
+                                        <div class="excavation-site harappa-site" data-site="Harappa">
+                                            <span class="site-name">Harappa Ruins</span>
+                                            <span class="site-features">Active Dig</span>
+                                        </div>
+                                        <div class="excavation-site mohenjo-site" data-site="Mohenjo Daro">
+                                            <span class="site-name">Mohenjo Daro</span>
+                                            <span class="site-features">UNESCO Site</span>
+                                        </div>
+                                        <div class="excavation-site lothal-site" data-site="Lothal">
+                                            <span class="site-name">Lothal Museum</span>
+                                            <span class="site-features">Archaeological Park</span>
+                                        </div>
+                                        <div class="research-center">🏛️ Research Station</div>
+                                        <div class="airport">✈️ International Airport</div>
+                                        <div class="university">🎓 University</div>
+                                    </div>
+                                </div>
+                                <div class="board-features">
+                                    <h4>Key Features:</h4>
+                                    <ul>
+                                        <li>Modern cities: Karachi, Lahore, Sukkur, Hyderabad</li>
+                                        <li>Excavation sites: Harappa dig site, Mohenjo Daro ruins, Lothal park</li>
+                                        <li>Infrastructure: Museums, research centers, universities</li>
+                                        <li>International connections: Airports, research networks, UNESCO partnerships</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 4: Card Designs -->
+                <div class="slide" data-slide="3">
+                    <div class="slide-content">
+                        <h2>Card Designs & Examples</h2>
+                        <div class="cards-container">
+                            <div class="card-category">
+                                <h3>🌀 Portal Cards Design</h3>
+                                <div class="card-example-container">
+                                    <div class="game-card portal-card">
+                                        <div class="card-header">
+                                            <div class="card-title">Time Portal</div>
+                                            <div class="card-cost">3 Research Points</div>
+                                        </div>
+                                        <div class="card-artwork portal-artwork">
+                                            <div class="portal-graphic">🌀</div>
+                                        </div>
+                                        <div class="card-effect">
+                                            Move any resource or technology between eras when board flips
+                                        </div>
+                                        <div class="card-type">Portal Card</div>
+                                    </div>
+                                    <div class="card-description">
+                                        <h4>Template Features:</h4>
+                                        <ul>
+                                            <li>Rusty gold border with mystical portal imagery</li>
+                                            <li>Cost displayed in top-right corner</li>
+                                            <li>Central artwork area with portal graphics</li>
+                                            <li>Clear effect description</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="card-category">
+                                <h3>💧 Water Management Cards Design</h3>
+                                <div class="card-example-container">
+                                    <div class="game-card water-card">
+                                        <div class="card-header">
+                                            <div class="card-title">Great Bath</div>
+                                            <div class="card-cost">4 Stone + 2 Labor</div>
+                                        </div>
+                                        <div class="card-artwork water-artwork">
+                                            <div class="bath-graphic">🏛️</div>
+                                        </div>
+                                        <div class="card-effect">
+                                            Provides +3 Culture and prevents disease outbreaks in your cities
+                                        </div>
+                                        <div class="card-type">Water Management</div>
+                                    </div>
+                                    <div class="card-description">
+                                        <h4>Template Features:</h4>
+                                        <ul>
+                                            <li>Blue-brown border with water/architecture theme</li>
+                                            <li>Building costs shown clearly</li>
+                                            <li>Architectural graphics in artwork area</li>
+                                            <li>Historical context in description</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="card-category">
+                                <h3>🏛️ Civilization Cards Design</h3>
+                                <div class="card-example-container">
+                                    <div class="game-card civilization-card">
+                                        <div class="card-header">
+                                            <div class="card-title">Urban Planner</div>
+                                            <div class="card-cost">2 Knowledge</div>
+                                        </div>
+                                        <div class="card-artwork civilization-artwork">
+                                            <div class="grid-graphic">⚏</div>
+                                        </div>
+                                        <div class="card-effect">
+                                            Build cities in perfect grid patterns for +2 bonus points each
+                                        </div>
+                                        <div class="card-type">Civilization</div>
+                                    </div>
+                                    <div class="card-description">
+                                        <h4>Template Features:</h4>
+                                        <ul>
+                                            <li>Terracotta border with cultural imagery</li>
+                                            <li>Ability cost and effect clearly stated</li>
+                                            <li>Grid city graphics for urban planning</li>
+                                            <li>Victory point value indicated</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="card-category">
+                                <h3>⚡ Disaster Cards Design</h3>
+                                <div class="card-example-container">
+                                    <div class="game-card disaster-card">
+                                        <div class="card-header">
+                                            <div class="card-title">Great Flood</div>
+                                            <div class="card-trigger">Event Phase</div>
+                                        </div>
+                                        <div class="card-artwork disaster-artwork">
+                                            <div class="flood-graphic">🌊</div>
+                                        </div>
+                                        <div class="card-effect">
+                                            Forces immediate board flip to Modern Era. All riverside cities lose 1 population
+                                        </div>
+                                        <div class="card-type">Disaster</div>
+                                    </div>
+                                    <div class="card-description">
+                                        <h4>Template Features:</h4>
+                                        <ul>
+                                            <li>Red-orange warning border</li>
+                                            <li>Trigger conditions clearly marked</li>
+                                            <li>Dramatic flood graphics</li>
+                                            <li>Board flip mechanics explained</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 5: Turn Structure & End Mechanics -->
+                <div class="slide" data-slide="4">
+                    <div class="slide-content">
+                        <h2>Turn Structure & How Players Know Turn Ends</h2>
+                        <div class="turn-structure-container">
+                            <div class="turn-phases">
+                                <h3>Complete Turn Sequence</h3>
+                                <div class="phase-list">
+                                    <div class="turn-phase">
+                                        <div class="phase-number">1</div>
+                                        <div class="phase-content">
+                                            <h4>Start Phase (30 seconds)</h4>
+                                            <ul>
+                                                <li>Draw resource cards equal to controlled territories</li>
+                                                <li>Check for automatic effects from previous turn</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="turn-phase">
+                                        <div class="phase-number">2</div>
+                                        <div class="phase-content">
+                                            <h4>Action Phase (2-3 minutes)</h4>
+                                            <ul>
+                                                <li>Choose exactly 2 actions from available list</li>
+                                                <li>Each action must be completed before choosing next</li>
+                                                <li>Visual action tokens help track completed actions</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="turn-phase">
+                                        <div class="phase-number">3</div>
+                                        <div class="phase-content">
+                                            <h4>Trade Phase (1-2 minutes)</h4>
+                                            <ul>
+                                                <li>Optional: Trade with other players</li>
+                                                <li>Use trade agreements and negotiation</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="turn-phase">
+                                        <div class="phase-number">4</div>
+                                        <div class="phase-content">
+                                            <h4>Event Phase (30 seconds)</h4>
+                                            <ul>
+                                                <li>Draw and resolve one event/disaster card</li>
+                                                <li>Apply effects immediately</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="turn-phase">
+                                        <div class="phase-number">5</div>
+                                        <div class="phase-content">
+                                            <h4>End Phase (30 seconds)</h4>
+                                            <ul>
+                                                <li>Check victory conditions</li>
+                                                <li>Check board flip triggers</li>
+                                                <li>Pass turn marker to next player</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="turn-indicators">
+                                <h3>Turn End Indicators</h3>
+                                <div class="indicators-grid">
+                                    <div class="indicator-item">
+                                        <div class="indicator-icon">🎯</div>
+                                        <h4>Turn Marker Token</h4>
+                                        <p>Physical token passed clockwise to indicate whose turn it is</p>
+                                    </div>
+                                    <div class="indicator-item">
+                                        <div class="indicator-icon">📋</div>
+                                        <h4>Action Tracking Board</h4>
+                                        <p>Each player has 2 action slots that must be filled to complete their turn</p>
+                                    </div>
+                                    <div class="indicator-item">
+                                        <div class="indicator-icon">⏰</div>
+                                        <h4>Timer Option</h4>
+                                        <p>Optional 5-minute sand timer for competitive play</p>
+                                    </div>
+                                    <div class="indicator-item">
+                                        <div class="indicator-icon">🏆</div>
+                                        <h4>Victory Check</h4>
+                                        <p>Mandatory check at end of each player's turn</p>
+                                    </div>
+                                    <div class="indicator-item">
+                                        <div class="indicator-icon">🔚</div>
+                                        <h4>End Turn Button</h4>
+                                        <p>Clear "end turn" button or action on player board</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="available-actions">
+                                <h3>Available Actions (Choose 2 per turn)</h3>
+                                <div class="actions-grid">
+                                    <div class="action-item">
+                                        <h4>🏘️ Build Settlement</h4>
+                                        <p>Cost: 2 Stone + 1 Labor<br>Effect: Place settlement on empty land space</p>
+                                    </div>
+                                    <div class="action-item">
+                                        <h4>🏙️ Upgrade to City</h4>
+                                        <p>Cost: 4 Stone + 2 Labor<br>Effect: Convert settlement to city with grid layout</p>
+                                    </div>
+                                    <div class="action-item">
+                                        <h4>💧 Construct Water System</h4>
+                                        <p>Cost: 3 Stone + 1 Knowledge<br>Effect: Build wells, drains, or baths</p>
+                                    </div>
+                                    <div class="action-item">
+                                        <h4>🛣️ Establish Trade Route</h4>
+                                        <p>Cost: 2 Labor + 1 Trade Good<br>Effect: Connect to distant civilization</p>
+                                    </div>
+                                    <div class="action-item">
+                                        <h4>🔬 Research Technology</h4>
+                                        <p>Cost: 2 Knowledge<br>Effect: Draw and keep technology card</p>
+                                    </div>
+                                    <div class="action-item">
+                                        <h4>🗂️ Play Special Card</h4>
+                                        <p>Cost: As specified on card<br>Effect: Varies by card type</p>
+                                    </div>
+                                    <div class="action-item modern-action">
+                                        <h4>⛏️ Archaeological Expedition</h4>
+                                        <p>Cost: 3 Research Points (Modern Era only)<br>Effect: Excavate ancient site for artifacts</p>
+                                    </div>
+                                    <div class="action-item modern-action">
+                                        <h4>🏛️ Build Museum</h4>
+                                        <p>Cost: 4 Resources + 2 Knowledge (Modern Era only)<br>Effect: Display artifacts for culture points</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 6: Special Abilities & Portal Mechanics -->
+                <div class="slide" data-slide="5">
+                    <div class="slide-content">
+                        <h2>🌀 Special Abilities & Portal Mechanics</h2>
+                        <div class="cards-container">
+                            <div class="card-category">
+                                <h3>🌀 Portal Cards</h3>
+                                <div class="ability-cards-grid">
+                                    <div class="ability-card portal">
+                                        <h4>Time Portal</h4>
+                                        <p>Move resources or technologies between eras when board flips</p>
+                                    </div>
+                                    <div class="ability-card portal">
+                                        <h4>Trade Portal</h4>
+                                        <p>Establish instant trade routes across vast distances</p>
+                                    </div>
+                                    <div class="ability-card portal">
+                                        <h4>Knowledge Portal</h4>
+                                        <p>Copy an opponent's technology advancement</p>
+                                    </div>
+                                    <div class="ability-card portal">
+                                        <h4>Archaeological Portal</h4>
+                                        <p>Discover ancient technologies in the modern era</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="card-category">
+                                <h3>💧 Water Management Cards</h3>
+                                <div class="ability-cards-grid">
+                                    <div class="ability-card water">
+                                        <h4>Great Bath</h4>
+                                        <p>Massive public works project providing culture and health bonuses</p>
+                                    </div>
+                                    <div class="ability-card water">
+                                        <h4>Drainage Master</h4>
+                                        <p>Advanced sewage system preventing disease outbreaks</p>
+                                    </div>
+                                    <div class="ability-card water">
+                                        <h4>Monsoon Control</h4>
+                                        <p>Redirect river flow to benefit your cities</p>
+                                    </div>
+                                    <div class="ability-card water">
+                                        <h4>Well Network</h4>
+                                        <p>Establish water supply chains across multiple settlements</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="card-category">
+                                <h3>🏛️ Civilization Cards</h3>
+                                <div class="ability-cards-grid">
+                                    <div class="ability-card civilization">
+                                        <h4>Urban Planner</h4>
+                                        <p>Build cities in perfect grid patterns for bonus points</p>
+                                    </div>
+                                    <div class="ability-card civilization">
+                                        <h4>Master Trader</h4>
+                                        <p>Establish exclusive trade routes with distant civilizations</p>
+                                    </div>
+                                    <div class="ability-card civilization">
+                                        <h4>Script Keeper</h4>
+                                        <p>Develop the mysterious Indus Valley writing system</p>
+                                    </div>
+                                    <div class="ability-card civilization">
+                                        <h4>Seal Crafter</h4>
+                                        <p>Create official seals for enhanced trade negotiations</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="card-category">
+                                <h3>⚡ Disaster Cards</h3>
+                                <div class="ability-cards-grid">
+                                    <div class="ability-card disaster">
+                                        <h4>Great Flood</h4>
+                                        <p>Forces immediate board flip to modern era</p>
+                                    </div>
+                                    <div class="ability-card disaster">
+                                        <h4>River Shift</h4>
+                                        <p>Alters trade routes and city viability</p>
+                                    </div>
+                                    <div class="ability-card disaster">
+                                        <h4>Aryan Migration</h4>
+                                        <p>Population pressure from northern tribes</p>
+                                    </div>
+                                    <div class="ability-card disaster">
+                                        <h4>Climate Change</h4>
+                                        <p>Affects agricultural production across the valley</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 7: Victory Conditions -->
+                <div class="slide" data-slide="6">
+                    <div class="slide-content">
+                        <h2>Victory Paths & Win Conditions</h2>
+                        <div class="victory-container">
+                            <div class="victory-era ancient-victories">
+                                <h3>🏺 Ancient Era Victory Conditions (25 points each)</h3>
+                                <div class="victory-cards">
+                                    <div class="victory-card">
+                                        <h4>🏗️ Urban Planning Master</h4>
+                                        <ul>
+                                            <li>Build 5 cities in perfect grid patterns</li>
+                                            <li>Construct the Great Bath and advanced drainage systems</li>
+                                            <li>Control 3+ river confluence points</li>
+                                        </ul>
+                                    </div>
+                                    <div class="victory-card">
+                                        <h4>🗺️ Trade Network Dominance</h4>
+                                        <ul>
+                                            <li>Establish trade routes to Mesopotamia, Egypt, and Central Asia</li>
+                                            <li>Control 4+ different trade goods simultaneously</li>
+                                            <li>Build 6+ trade posts across the board</li>
+                                        </ul>
+                                    </div>
+                                    <div class="victory-card">
+                                        <h4>🔬 Technological Advancement</h4>
+                                        <ul>
+                                            <li>Research 8+ technology cards</li>
+                                            <li>Develop standardized weights, measures, and script</li>
+                                            <li>Build granaries and advanced storage systems</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="victory-era modern-victories">
+                                <h3>⚱️ Modern Era Victory Conditions (25 points each)</h3>
+                                <div class="victory-cards">
+                                    <div class="victory-card">
+                                        <h4>🔍 Archaeological Discovery</h4>
+                                        <ul>
+                                            <li>Excavate 5+ major archaeological sites</li>
+                                            <li>Reconstruct the Indus Valley civilization history</li>
+                                            <li>Build museums and research centers</li>
+                                        </ul>
+                                    </div>
+                                    <div class="victory-card">
+                                        <h4>🏛️ Cultural Preservation</h4>
+                                        <ul>
+                                            <li>Establish UNESCO World Heritage sites</li>
+                                            <li>Develop tourism infrastructure</li>
+                                            <li>Publish research on Indus Valley discoveries</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="special-victory">
+                                <h3>⭐ Special Victory: Time Master (30 points)</h3>
+                                <div class="victory-card special">
+                                    <h4>🌀 The Ultimate Achievement</h4>
+                                    <p>Successfully guide your civilization through both eras, achieving victories in both Ancient and Modern periods</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 8: Game Setup & Components -->
+                <div class="slide" data-slide="7">
+                    <div class="slide-content">
+                        <h2>Game Setup & Physical Components</h2>
+                        <div class="setup-and-components">
+                            <div class="setup-section">
+                                <h3>🎯 Game Setup</h3>
+                                <ol class="setup-steps">
+                                    <li>Place reversible board with Ancient Era side up</li>
+                                    <li>Each player chooses a starting location (Harappa, Mohenjo Daro, Lothal, or Dholavira)</li>
+                                    <li>Place starting cities and resource tokens</li>
+                                    <li>Shuffle all card decks and place them accessible to all players</li>
+                                    <li>Set water management tracks to starting positions</li>
+                                    <li>Place portal tokens on designated spaces</li>
+                                </ol>
+                            </div>
+
+                            <div class="components-grid">
+                                <div class="component-section">
+                                    <h3>🎯 Physical Components</h3>
+                                    <ul class="component-list">
+                                        <li><span class="component-icon">📋</span>1 Large reversible board (Ancient/Modern eras)</li>
+                                        <li><span class="component-icon">📊</span>4 Player civilization boards</li>
+                                        <li><span class="component-icon">🏘️</span>120+ wooden pieces (cities, settlements, trade posts)</li>
+                                        <li><span class="component-icon">🌾</span>60+ resource tokens (grain, cotton, metals, ceramics)</li>
+                                        <li><span class="component-icon">💧</span>4 water management track boards</li>
+                                    </ul>
+                                </div>
+                                <div class="component-section">
+                                    <h3>🗂️ Card Decks</h3>
+                                    <ul class="component-list">
+                                        <li><span class="component-icon">✨</span>80 Special Ability Cards</li>
+                                        <li><span class="component-icon">🔬</span>40 Technology Cards</li>
+                                        <li><span class="component-icon">⚡</span>30 Disaster/Event Cards</li>
+                                        <li><span class="component-icon">📦</span>24 Trade Goods Cards</li>
+                                    </ul>
+                                </div>
+                                <div class="component-section">
+                                    <h3>🌟 Special Components</h3>
+                                    <ul class="component-list">
+                                        <li><span class="component-icon">🌀</span>2 Portal tokens (for time-travel mechanics)</li>
+                                        <li><span class="component-icon">📉</span>1 Civilization Decline marker</li>
+                                        <li><span class="component-icon">👥</span>4 Archaeological expedition meeples</li>
+                                        <li><span class="component-icon">🛁</span>1 Great Bath centerpiece</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 9: Development Resources -->
+                <div class="slide" data-slide="8">
+                    <div class="slide-content">
+                        <h2>Development Resources & Timeline</h2>
+                        <div class="resources-grid">
+                            <div class="resource-section">
+                                <h3>📚 Historical Research</h3>
+                                <div class="resource-items">
+                                    <div class="resource-item">
+                                        <h4>📖 Academic Publications</h4>
+                                        <p>Archaeological Survey of India publications and Indus Valley Civilization academic papers</p>
+                                    </div>
+                                    <div class="resource-item">
+                                        <h4>🏛️ Virtual Museums</h4>
+                                        <p>Virtual museum tours of Harappa and Mohenjo Daro archaeological sites</p>
+                                    </div>
+                                    <div class="resource-item">
+                                        <h4>🎬 Documentary Films</h4>
+                                        <p>Educational documentaries about ancient urban planning and archaeological discoveries</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="resource-section">
+                                <h3>🛠️ Game Design Tools</h3>
+                                <div class="resource-items">
+                                    <div class="resource-item">
+                                        <h4>🎨 Board Game Maker Studio</h4>
+                                        <p>Professional tool for prototype creation and component design</p>
+                                    </div>
+                                    <div class="resource-item">
+                                        <h4>📐 Canva Design Platform</h4>
+                                        <p>User-friendly platform for card and board artwork creation</p>
+                                    </div>
+                                    <div class="resource-item">
+                                        <h4>🎮 TabletopSimulator</h4>
+                                        <p>Digital platform for playtesting and remote game sessions</p>
+                                    </div>
+                                    <div class="resource-item">
+                                        <h4>🖨️ Print & Play Services</h4>
+                                        <p>Professional printing services for physical prototypes</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="resource-section">
+                                <h3>👥 Playtesting Communities</h3>
+                                <div class="resource-items">
+                                    <div class="resource-item">
+                                        <h4>🎯 Board Game Designers Guild</h4>
+                                        <p>Professional community for feedback and collaboration</p>
+                                    </div>
+                                    <div class="resource-item">
+                                        <h4>🎲 Local Gaming Groups</h4>
+                                        <p>Local gaming clubs and communities for playtesting sessions</p>
+                                    </div>
+                                    <div class="resource-item">
+                                        <h4>💬 Online Communities</h4>
+                                        <p>Digital board game communities and forums for feedback</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="resource-section">
+                                <h3>📅 Development Timeline</h3>
+                                <div class="resource-items">
+                                    <div class="resource-item">
+                                        <h4>Week 1-2: Research & Concept</h4>
+                                        <p>Historical research, board design, and initial card concepts</p>
+                                    </div>
+                                    <div class="resource-item">
+                                        <h4>Week 3-4: Prototyping</h4>
+                                        <p>Create physical prototypes, basic playtesting, mechanic refinement</p>
+                                    </div>
+                                    <div class="resource-item">
+                                        <h4>Week 5: Final Polish</h4>
+                                        <p>Final testing, rulebook creation, presentation materials</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
